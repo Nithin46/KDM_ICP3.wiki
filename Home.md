@@ -12,7 +12,7 @@ In this assignment, I have learned how to perform different wordnet tasks on the
 
 [Github](https://github.com/Nithin46/KDM_ICP3)
 
-[Youtube Video](temp)
+[Youtube Video](https://youtu.be/VrUKgBJmMUE))
 
 ![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Import.png)
 ![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Wordnet%20Operations.png)
