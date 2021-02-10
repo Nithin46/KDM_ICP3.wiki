@@ -8,6 +8,8 @@ In this assignment, I have learned how to perform different wordnet tasks on the
 * Holonym - denotes membership to something.
 * Entailment - denotes how verbs are involved (Relationship specific to verbs).
 
+And I have done the "Triplets extraction" from the given sentence using the "textacy" library.
+
 [Google Colab](https://colab.research.google.com/drive/1wTY9K9aiJhQ0s3VyMTcv4VrRfQCX4dkm#scrollTo=qiNcnqG8cMsP)
 
 [Github](https://github.com/Nithin46/KDM_ICP3)
@@ -17,3 +19,5 @@ In this assignment, I have learned how to perform different wordnet tasks on the
 ![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Import.png)
 ![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Wordnet%20Operations.png)
 ![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Wordnet%20Output.png)
+![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Triplets.png)
+![](https://github.com/Nithin46/KDM_ICP3/blob/main/Documents/Triplets%20output.png)
